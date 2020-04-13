@@ -257,3 +257,6 @@ untuk contoh tampilan awal dari web adalah seperti berikut :
 2.selain itu juga tidak munculnya alert konfirmasi delete pada saat saya klik delete,hal tersebut terjadi karena pada app.component.html pada button delete tidak ada menu klik untuk kode program yang benar aternyata seperti berikut: <button mat-menu-item (click)="konfirmasiHapus(item.id)">Delete
 
 3.pada saat browser di jalankan masih terjadi eror pada tampilan webnya ternyata kesalahan terletak pada file tambah-alamat.component.ts class simpan data yang benar kode programnya adalah seperti berikut simpan(data) { if(data.id == undefined) { this.api.simpan(data).subscribe(res=>{ this.dialogRef.close(true); }); }else{ this.api.ubah(data).subscribe(res=>{ this.dialogRef.close(true); }) } }
+
+4.untuk hal baru yang saya temukan sangat banyak sekali salah satunya adalah penyimpanan data pada database langsung dari sebuah situsnya langsung.
+

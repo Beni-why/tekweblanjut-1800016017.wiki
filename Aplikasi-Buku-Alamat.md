@@ -101,7 +101,11 @@ Keempat, menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmas
 
 ![25](https://user-images.githubusercontent.com/62318591/79060801-b40d9280-7cb3-11ea-98bf-afdf1abd7e1e.PNG)
 
-selanjutnya adalah membuat Api mwngunakan codeigniter mewajibkan untuk memiliki aplikasi xampp yang di dalam nya sudah ada apache dan mysql. API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. API bertugas untuk mengambil, menyimpan, memperbarui, atau menghapus data dari database jika ada permintaan dari aplikasi angular untuk kemudian memberikan respon kepada aplikasi Angular tentang permintaan yang dikirim. (Lihat skema aplikasi pada bagian awal) downliad melalu web github https://github.com/faridsurya/restapi_codeigniter3 kemudian ekstraksi fielkemudian pidahkan file ke dalam fokdel htdoc yang berada di folder xampp kemudian remane menjaid rest-api.
+selanjutnya adalah membuat Api mwngunakan codeigniter mewajibkan untuk memiliki aplikasi xampp yang di dalam nya sudah ada apache dan mysql. 
+
+![52](https://user-images.githubusercontent.com/62318591/79085357-7156c380-7d62-11ea-8a26-6e86d88731f8.PNG)
+
+API (Application Programming Interface) ini digunakan untuk media komunikasi antara aplikasi Angular dengan database. Hal ini dilakukan karena Angular tidak dapat berkomunikasi secara langsung dengan SQL database yang ada pada server. API bertugas untuk mengambil, menyimpan, memperbarui, atau menghapus data dari database jika ada permintaan dari aplikasi angular untuk kemudian memberikan respon kepada aplikasi Angular tentang permintaan yang dikirim. (Lihat skema aplikasi pada bagian awal) downliad melalu web github https://github.com/faridsurya/restapi_codeigniter3 kemudian ekstraksi fielkemudian pidahkan file ke dalam fokdel htdoc yang berada di folder xampp kemudian remane menjaid rest-api.
 
 Mengatur Koneksi HTTP Angular Sekarang kita tinggalkan dulu aplikasi API Codeigniter. Kita akan membuat pengaturan pada aplikasi Angular agar terhubung dengan API Codeigniter. Ikuti langkah berikut untuk melakukan pengaturan koneksi HTTP pada angular.
 
@@ -242,10 +246,13 @@ Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah me
 
 ![50](https://user-images.githubusercontent.com/62318591/79060829-d1426100-7cb3-11ea-88cf-130543a3464c.PNG)
 
+untuk contoh tampilan awal dari web adalah seperti berikut :
+
+![51](https://user-images.githubusercontent.com/62318591/79085361-73208700-7d62-11ea-8291-4403340faec9.PNG)
 
 # tambahan :
 
-1.tentunya dalam mebuat aplikasi angular ini banyakl di temukan erorr,namun eror yang terjadi hanya karena tingkat ketelitian yang kurang,seperti pada saat saya memindahkan file rest-api ke dalam folder xampp,ternyata folder tersebut saya letakan di folder xampp yang tidak aktif dan yang terjadi maka keterangan STATUS pada network saat di buka melalui console terlihat erorr,
+1.tentunya dalam mebuat aplikasi angular ini banyakl di temukan erorr,namun eror yang terjadi hanya karena tingkat ketelitian yang kurang,seperti pada saat saya memindahkan file rest-api ke dalam folder xampp,ternyata folder tersebut saya letakan di folder xampp yang tidak aktif dan yang terjadi maka keterangan STATUS pada network saat di buka melalui console terlihat erorr,kemudian kebanyakan kesalahan karena typo dalam penulisan,maksudnya tidak konsisten penulisannya juga bisa karena keliru saat mengetik,kadang juga kurang tanda (}) tutup kurung kurawal saja web tampilannya bisa jadi berantakan bahkan eror tidak dapat di akses.
 
 2.selain itu juga tidak munculnya alert konfirmasi delete pada saat saya klik delete,hal tersebut terjadi karena pada app.component.html pada button delete tidak ada menu klik untuk kode program yang benar aternyata seperti berikut: <button mat-menu-item (click)="konfirmasiHapus(item.id)">Delete
 
